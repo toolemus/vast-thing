@@ -56,7 +56,7 @@ VAE_APPROX=(
 )
 
 TEXT_ENCODERS=(
-    "https://huggingface.co/LokkenJP/TenEros_Max_optimized_learned/resolve/main/text_encoder/Latest_learned/qwen3vl_32b_minimax_h3_learned_compact_w4w6int8.safetensors"
+    "https://huggingface.co/LokkenJP/Qwen3-VL-H3_optimized_learned/resolve/main/qwen3vl_32b_minimax_h3_learned_compact_w4w6int8_v2b.safetensors"
     #"https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors"
 )
 
